@@ -36,7 +36,7 @@ const updateKnightRider = () => {
         currentIndex--;
         if (currentIndex < 0) {
             direction = "RIGHT";
-            currentIndex = 0;
+            curren tIndex = 0;
         }
     }
 };
