@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    width: 80%;
+}
+
+h1 {
+    color: #e74c3c;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+.line {
+    height: 2px;
+    background-color: white;
+    width: 100%;
+    margin: 5px 0;
+}
+
+.light-bar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 0;
+}
+
+.light {
+    width: 80px;
+    height: 40px;
+    background-color: white;
+    border-radius: 4px;
+    border: 1px solid #555;
+}
+
+.controls {
+    margin-top: 30px;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 16px;
+    margin: 0 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+#btnStart {
+    background-color: #27ae60;
+    color: white;
+}
+
+#btnStop {
+    background-color: #c0392b;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.8;
+}
